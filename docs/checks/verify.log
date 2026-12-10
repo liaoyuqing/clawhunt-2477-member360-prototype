@@ -1,0 +1,68 @@
+[PASS] index.html 引用本地样式与脚本  -> 无外部资源引用
+[PASS] styles.css 无外链字体或图片
+[PASS] 页面声明语言与视口
+[PASS] 卫生规则自检：样例全部命中
+[PASS] 源码无平台密钥
+[PASS] 源码无GitHub token
+[PASS] 源码无Authorization 头
+[PASS] 源码无本机回环地址
+[PASS] 源码无裸 IP
+[PASS] 源码无40 位 sha
+[PASS] 源码无待办标记
+[PASS] 源码无Windows 绝对路径
+[PASS] 三类标签颜色互不相同  -> #eaf1ff / #fff3e0 / #e7f7ee
+[PASS] 样例联系人为 4 名且姓名带（虚构）  -> 王五（虚构）、李娜（虚构）、赵强（虚构）、孙悦（虚构）
+[PASS] 示例企业为虚构命名
+[PASS] 脱敏函数按 3+4 位保留
+[PASS] 标签区包含三类标签
+[PASS] 页内四个标签页
+[PASS] 找到无头浏览器  -> C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+[PASS] 状态 normal 渲染无脚本错误
+[PASS] 状态 normal 输出非空  -> 13619 字符
+[PASS] 状态 normal 画板截图已生成  -> 01-normal.png 186 KB
+[PASS] 状态 empty 渲染无脚本错误
+[PASS] 状态 empty 输出非空  -> 10087 字符
+[PASS] 状态 empty 画板截图已生成  -> 02-contacts-empty.png 158 KB
+[PASS] 状态 missing 渲染无脚本错误
+[PASS] 状态 missing 输出非空  -> 13745 字符
+[PASS] 状态 missing 画板截图已生成  -> 03-fields-missing.png 187 KB
+[PASS] 状态 masked 渲染无脚本错误
+[PASS] 状态 masked 输出非空  -> 13970 字符
+[PASS] 状态 masked 画板截图已生成  -> 04-guest-masked.png 195 KB
+[PASS] 状态 skeleton 渲染无脚本错误
+[PASS] 状态 skeleton 输出非空  -> 1889 字符
+[PASS] 状态 skeleton 画板截图已生成  -> 05-loading-skeleton.png 194 KB
+[PASS] 状态 error 渲染无脚本错误
+[PASS] 状态 error 输出非空  -> 1803 字符
+[PASS] 状态 error 画板截图已生成  -> 06-load-error.png 31 KB
+[PASS] 交互分镜 tag-add 渲染无错误
+[PASS] 交互分镜 tag-add 截图已生成  -> 07-tag-add-form.png 133 KB
+[PASS] 交互分镜 tag-added 渲染无错误
+[PASS] 交互分镜 tag-added 截图已生成  -> 08-tag-added.png 137 KB
+[PASS] 交互分镜 tag-deleted 渲染无错误
+[PASS] 交互分镜 tag-deleted 截图已生成  -> 09-tag-deleted.png 140 KB
+[PASS] 交互分镜 drawer-record 渲染无错误
+[PASS] 交互分镜 drawer-record 截图已生成  -> 10-drawer-record.png 129 KB
+[PASS] AC2 新增标签：表单打开且可输入
+[PASS] AC2 新增标签：提交后行业标签变为 4 个
+[PASS] AC2 删除标签：删除后行业标签变为 2 个且有撤销提示
+[PASS] 快捷按钮打开抽屉
+[PASS] AC1 页头 6 个信息项  -> 6 项
+[PASS] AC1 三个快捷按钮
+[PASS] AC1 页头含企业名称/等级/入驻状态/负责员工/倒计时
+[PASS] AC1 页头信息项标注（testid）齐全
+[PASS] AC1 三个快捷按钮标注齐全
+[PASS] AC2 标签区三组且可增删  -> 删除按钮 9 个
+[PASS] AC2 三类标签渲染出不同颜色类
+[PASS] AC3 状态一 联系人为空
+[PASS] AC3 状态二 待补充可点击补录  -> 2 个待补充字段
+[PASS] AC3 状态三 非负责员工联系方式脱敏
+[PASS] AC3 状态三 只读禁用写操作
+[PASS] AC3 骨架与报错两态
+[PASS] AC4 页面上 4 张联系人卡片且姓名含（虚构）
+[PASS] 页内标签页四个、后三个仅有空状态
+[PASS] 档案六个字段齐全
+[PASS] 联系人卡片含职务/关键决策人/小程序认证/最近联系
+[PASS] 主联系人标记与设置按钮
+
+合计 66 项，通过 66 项，失败 0 项

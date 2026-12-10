@@ -1,0 +1,8 @@
+.gitignore
+node_modules/
+BRIEF.md
+REQUIREMENT.md
+REVIEW.md
+session-id.txt
+*.zip
+.DS_Store

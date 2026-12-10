@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>会员 360 · 示例新材料有限公司（虚构）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-bar" role="region" aria-label="原型演示控制">
+    <span class="demo-bar__title">原型演示</span>
+    <div class="demo-bar__states" id="state-switcher" role="group" aria-label="切换演示状态"></div>
+    <p class="demo-bar__hint" id="demo-hint">正常数据 · 负责员工查看</p>
+  </div>
+  <main id="app" class="app" data-state="normal"></main>
+  <div id="drawer-root"></div>
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
