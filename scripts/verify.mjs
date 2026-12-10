@@ -70,10 +70,10 @@ for (const rule of BANNED) {
 }
 
 /* ---------------- 2. 需求静态约束 ---------------- */
-const industryBg = (css.match(/\.tag--industry\s*\{[^}]*background:\s*(#[0-9a-f]{6})/i) || [])[1];
-const needBg = (css.match(/\.tag--need\s*\{[^}]*background:\s*(#[0-9a-f]{6})/i) || [])[1];
-const skillBg = (css.match(/\.tag--skill\s*\{[^}]*background:\s*(#[0-9a-f]{6})/i) || [])[1];
-check("三类标签颜色互不相同", Boolean(industryBg && needBg && skillBg) && new Set([industryBg, needBg, skillBg]).size === 3, [industryBg, needBg, skillBg].join(" / "));
+const industryBg = (css.match(/\.tag--industry\s*\{[^}]*background[\t ]*:[\t ]*#([0-9a-f]{6})/i) || [])[1];
+const needBg = (css.match(/\.tag--need\s*\{[^}]*background[\t ]*:[\t ]*#([0-9a-f]{6})/i) || [])[1];
+const skillBg = (css.match(/\.tag--skill\s*\{[^}]*background[\t ]*:[\t ]*#([0-9a-f]{6})/i) || [])[1];
+check("三类标签颜色互不相同", Boolean(industryBg && needBg && skillBg) && new Set([industryBg, needBg, skillBg]).size === 3, [industryBg, needBg, skillBg].map(function (v) { return v ? "#" + v : v; }).join(" / "));
 
 const contactsBlock = js.slice(js.indexOf("contacts: ["), js.indexOf("]\n};"));
 const nameMatches = [...contactsBlock.matchAll(/name: "([^"]+)"/g)].map((m) => m[1]);
@@ -137,7 +137,7 @@ const SHOT_SIZE = {
 };
 
 const BIN = findBrowser();
-check("找到无头浏览器", Boolean(BIN), BIN || "未找到 Edge/Chrome，可设置 EDGE_BIN");
+check("找到无头浏览器", Boolean(BIN), BIN ? path.basename(BIN) + "（本机路径已隐去）" : "未找到 Edge/Chrome，可设置 EDGE_BIN");
 if (!BIN) { printSummary(); process.exit(2); }
 fs.mkdirSync(SHOTS, { recursive: true });
 
